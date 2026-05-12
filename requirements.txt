@@ -1,0 +1,14 @@
+torch>=2.0.0
+torchvision>=0.15.0
+tensorflow>=2.12.0
+tf-slim
+numpy>=1.26.0
+rawpy>=0.21.0
+opencv-python
+scikit-image
+scipy
+Pillow
+imageio
+lpips
+pandas
+xlsxwriter
