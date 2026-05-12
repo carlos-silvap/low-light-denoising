@@ -68,9 +68,11 @@ Statistical significance tested with Wilcoxon signed-rank tests (normality rejec
 
 ```
 ├── notebooks/
-│   ├── SID_UNet.ipynb          # SID model training & evaluation
-│   └── ResidualCNN_SE.ipynb    # Residual CNN + SE training & evaluation
-├── results/                    # Output images and metric plots
+│   ├── 01_train_residual_cnn.ipynb     # Residual CNN + SE training on SID dataset
+│   ├── 02_test_residual_cnn.ipynb      # Residual CNN + SE evaluation (PSNR, SSIM, LPIPS)
+│   ├── 03_test_sid_unet.ipynb          # SID U-Net evaluation on SID dataset
+│   └── 04_generalization_test.ipynb    # Generalization test on unseen phone images
+├── requirements.txt
 └── README.md
 ```
 
